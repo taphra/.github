@@ -11,7 +11,7 @@
 
 Taphra is a full-stack framework for PHP 8.2 and later: routing, an ORM, auth with two-factor login, queues, email, localisation and Stripe billing, plus AI providers, an agent loop and an MCP server, in one Composer install. Fast on plain php-fpm, safe by default, and ready for coding agents.
 
-Taphra is new to the public, but not new: it grew out of WebAlgo, a minimal PHP framework built in-house at [Prodacity](https://prodacity.com) and used from 2010 to 2020 on several projects Prodacity built for its clients, which are still running today. [Where Taphra comes from](https://taphra.dev/why/#lineage).
+Taphra is new to the public, but not new: it grew out of WebAlgo, a minimal PHP framework that the people behind [Prodacity](https://prodacity.com) wrote and used from 2010 to 2020 to build several projects for their clients, which are still running today. [Where Taphra comes from](https://taphra.dev/why/#lineage).
 
 ```bash
 composer create-project taphra/skeleton my-app
