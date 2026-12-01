@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center"><b>A PHP framework for the agent era.</b> Small enough to read, explicit enough to review.</p>
+<p align="center"><b>Full-stack PHP for the agent era.</b> AI and MCP included.</p>
 
 Taphra is a full-stack framework for PHP 8.2 and later: routing, an ORM, auth with two-factor login, queues, email, localisation and Stripe billing, plus AI providers, an agent loop and an MCP server, in one Composer install. Fast on plain php-fpm, safe by default, and ready for coding agents.
 
